@@ -119,12 +119,12 @@
    "logs": "round-logs",
    "round_end": "host: results in",
    "package": {
-    "file": "game.climbers.a58168b7c73a.tar.gz",
-    "sha256": "a58168b7c73ad0f199e1e9ea12191434167b69bf9ff73faa19a3fb8dc55838e7",
-    "size": 3083499
+    "file": "game.climbers.5dcf9a936d3b.tar.gz",
+    "sha256": "5dcf9a936d3b80f0baa62a6d662465fdd2273ccf41813da09edf3e7c75b2db76",
+    "size": 3492478
    },
    "handheld_files": [
-    "climbers.climbers.af597dced30c"
+    "climbers.climbers.1ececb8bd4b9"
    ]
   },
   {
@@ -234,15 +234,15 @@
   }
  ],
  "hub": {
-  "file": "hub.core.27c5d73d4075.tar.gz",
-  "sha256": "27c5d73d40752cc2edebcd3e116f3a21859867a65b7e0e049940998c1b7cdeff",
-  "size": 74305
+  "file": "hub.core.3e7dc5a733c9.tar.gz",
+  "sha256": "3e7dc5a733c94f434c708d53cc1ddaaf973405dc5831fd83e18e02dbb1250130",
+  "size": 74401
  },
  "announcer": {
-  "file": "announcer.voice.d770d3ba8f36.tar.gz",
-  "sha256": "d770d3ba8f36934282b0dbe396f721b87f06e265dde314bb0ae132594c8f5267",
-  "size": 2632130
+  "file": "announcer.voice.906a45c0fc45.tar.gz",
+  "sha256": "906a45c0fc455ecc8de0b255717da64719dc96f52f864e58413c634822885797",
+  "size": 4625020
  },
- "version": "20261126.110534",
- "published": "2026-11-26 11:05 UTC"
+ "version": "20261212.011347",
+ "published": "2026-12-12 01:13 UTC"
 }
