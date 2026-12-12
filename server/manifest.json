@@ -35,12 +35,12 @@
    "logs": "match-logs",
    "round_end": "host: full time",
    "package": {
-    "file": "game.football.ee5d80e5ef8b.tar.gz",
-    "sha256": "ee5d80e5ef8bee37e82ede3c41a1dbb2a9e624db64f3f356cb13b2a870464899",
-    "size": 2960986
+    "file": "game.football.5a47cdd760e3.tar.gz",
+    "sha256": "5a47cdd760e32beeb57b8a833832943c6e5df60e80d67feeacb4a3762b671a47",
+    "size": 3200573
    },
    "handheld_files": [
-    "football.football.baf8d118c1b4"
+    "football.football.2bff481a1f42"
    ]
   },
   {
@@ -239,10 +239,10 @@
   "size": 74401
  },
  "announcer": {
-  "file": "announcer.voice.397acda8b9e1.tar.gz",
-  "sha256": "397acda8b9e1223f9f466d0d3d79c8641a9763829e553e78d4ddb3a49e65f25a",
-  "size": 10273184
+  "file": "announcer.voice.50dcbec54f3b.tar.gz",
+  "sha256": "50dcbec54f3bb7556fa89a9177893be892cb698747e1e9a4fbec2d57905dc1e9",
+  "size": 13215452
  },
- "version": "20261212.073405",
- "published": "2026-12-12 07:34 UTC"
+ "version": "20261212.101734",
+ "published": "2026-12-12 10:17 UTC"
 }
