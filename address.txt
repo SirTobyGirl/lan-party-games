@@ -1,0 +1,18 @@
+# LAN Party address file. The live copy is address.txt in the public lan-party-games repo, and every
+# handheld reads it at start and every 10 minutes (config.txt's ADDRESS_URL). Change servers, ports and
+# settings here, merge, and the devices follow without a new package.
+#
+# The online server (the device's config.txt ONLINE is tried after these).
+online tobygames.duckdns.org:8000
+# LAN hubs, tried if the online server doesn't answer (port 8000 if none is given).
+# server 192.168.1.20:8000
+# Other servers that players aged 21 and over can pick at start ("all" instead of 21+ shows it
+# to everyone). Younger players always go straight to the main server above.
+# party 21+ 192.168.1.40:8000 Late night games
+# Where handheld game files and LAN Party packages are downloaded from.
+games https://raw.githubusercontent.com/SirTobyGirl/lan-party-games/main/games/
+# Settings that override config.txt on every device: ONLINE, HUB_PORT, GAMES_URL, PLAY_URL, ADULT_AGE,
+# and any LP_... name (for services added later, e.g. "set LP_VOICE_PORT 8100").
+# set PLAY_URL https://tobygames.duckdns.org/
+# Newest LAN Party package (version, sha256 of games/lanparty-shell.<sha12>.tar.gz). Devices download it
+# while playing and install it at their next start. Written by handheld-os/tools/publish-shell.py.
