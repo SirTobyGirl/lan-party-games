@@ -68,21 +68,21 @@
    "id": "archery",
    "title": "LAN Party Archery",
    "short": "Archery",
-   "blurb": "Three-minute bow-and-arrow deathmatch. Drop in any time.",
+   "blurb": "Bow-and-arrow rounds across five arenas: free for all, red vs blue, and sieges against skeletons. Drop in any time.",
    "binary": "archery",
    "web": "web",
    "handheld": "handheld",
    "udp": 47830,
    "web_port": 8110,
    "logs": "round-logs",
-   "round_end": "host: results in",
+   "round_end": "host: round over",
    "package": {
-    "file": "game.archery.38891289d177.tar.gz",
-    "sha256": "38891289d1773b91e87ec443ca7644da3bc1b71932080286bf6dbca52614aad1",
-    "size": 3044710
+    "file": "game.archery.f37bfae4a8e5.tar.gz",
+    "sha256": "f37bfae4a8e5f62ada6f21e1206ee08cbb00b28c13d93a55221ca4d2e938a35f",
+    "size": 3568106
    },
    "handheld_files": [
-    "archery.archery.a7d036c0865d"
+    "archery.archery.438456ea7e46"
    ]
   },
   {
@@ -239,10 +239,10 @@
   "size": 74401
  },
  "announcer": {
-  "file": "announcer.voice.50dcbec54f3b.tar.gz",
-  "sha256": "50dcbec54f3bb7556fa89a9177893be892cb698747e1e9a4fbec2d57905dc1e9",
-  "size": 13215452
+  "file": "announcer.voice.0b9b30ac823c.tar.gz",
+  "sha256": "0b9b30ac823ced475db7b8cc6a7baeae557764c4c0fc3f45f7bcfdb562b3079b",
+  "size": 16128461
  },
- "version": "20261212.101734",
- "published": "2026-12-12 10:17 UTC"
+ "version": "20261217.180106",
+ "published": "2026-12-17 18:01 UTC"
 }
