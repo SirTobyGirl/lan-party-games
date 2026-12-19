@@ -77,12 +77,12 @@
    "logs": "round-logs",
    "round_end": "host: round over",
    "package": {
-    "file": "game.archery.f37bfae4a8e5.tar.gz",
-    "sha256": "f37bfae4a8e5f62ada6f21e1206ee08cbb00b28c13d93a55221ca4d2e938a35f",
-    "size": 3568106
+    "file": "game.archery.ae8a1a20517e.tar.gz",
+    "sha256": "ae8a1a20517eadcef99588c8635447bdcbbdab255332ceb80b0fee90dec232d8",
+    "size": 3530623
    },
    "handheld_files": [
-    "archery.archery.438456ea7e46"
+    "archery.archery.621864122a0a"
    ]
   },
   {
@@ -231,18 +231,39 @@
    "handheld_files": [
     "unityfactory.unityfactory.b3a35e9e69e9"
    ]
+  },
+  {
+   "id": "slumberisle",
+   "title": "Slumber Isle",
+   "short": "Slumber Isle",
+   "blurb": "A blocky co-op island adventure: find the foam sword, clear four dungeons for the Spring Boots, Power Gloves, Grapple Bow and Dash Horn, beat the bosses for their instruments, then play the Awakening Song on the summit to hatch the Golden Egg. Everything belongs to the party, and the island carries on between visits. Younger players take less damage and get a firefly trail. Drop in any time.",
+   "binary": "slumberisle",
+   "web": "web",
+   "handheld": "handheld",
+   "udp": 47899,
+   "web_port": 8210,
+   "logs": "island-logs",
+   "round_end": "host: (dungeon calm|island calm|results in)",
+   "package": {
+    "file": "game.slumberisle.c5b2b407d0c1.tar.gz",
+    "sha256": "c5b2b407d0c1a861aa0bd2cc0661090d785125b425b94ec66c865ea1c1cfee20",
+    "size": 3334175
+   },
+   "handheld_files": [
+    "slumberisle.slumberisle.82f101184cdc"
+   ]
   }
  ],
  "hub": {
-  "file": "hub.core.11419c1a368f.tar.gz",
-  "sha256": "11419c1a368ff9a3fe978db48b8b5e7244b23abac27aae95c930f8d2e4682df9",
-  "size": 74401
+  "file": "hub.core.27c5d73d4075.tar.gz",
+  "sha256": "27c5d73d40752cc2edebcd3e116f3a21859867a65b7e0e049940998c1b7cdeff",
+  "size": 74305
  },
  "announcer": {
-  "file": "announcer.voice.0b9b30ac823c.tar.gz",
-  "sha256": "0b9b30ac823ced475db7b8cc6a7baeae557764c4c0fc3f45f7bcfdb562b3079b",
-  "size": 16128461
+  "file": "announcer.voice.e82021ab4f45.tar.gz",
+  "sha256": "e82021ab4f45394836fc49eadb6621ef877429e475ed2845ec90242b78e17d67",
+  "size": 13255887
  },
- "version": "20261217.210732",
- "published": "2026-12-17 21:07 UTC"
+ "version": "20261219.110653",
+ "published": "2026-12-19 11:06 UTC"
 }
