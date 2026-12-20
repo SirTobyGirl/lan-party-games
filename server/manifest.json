@@ -252,18 +252,39 @@
    "handheld_files": [
     "slumberisle.slumberisle.82f101184cdc"
    ]
+  },
+  {
+   "id": "airwayisland",
+   "title": "Airway Island",
+   "short": "Airway Island",
+   "blurb": "A sunny island airport to explore together: board the jumbo jets, fly the little prop planes for 90 seconds of free flight before the auto-pilot lands you, run off the back of a jet with a parachute, drive the baggage tugs and climb the control tower. Younger players get a plane that levels itself and a parachute that finds safe ground. Drop in any time.",
+   "binary": "airwayisland",
+   "web": "web",
+   "handheld": "handheld",
+   "udp": 47885,
+   "web_port": 8195,
+   "logs": "airport-logs",
+   "round_end": "host: runway calm",
+   "package": {
+    "file": "game.airwayisland.6725c70125f3.tar.gz",
+    "sha256": "6725c70125f3ffc44861b1f4465f82db5c11e46a78f0f8fb00035ec4b37fbbc5",
+    "size": 3256864
+   },
+   "handheld_files": [
+    "airwayisland.airwayisland.8bfa22bdb84b"
+   ]
   }
  ],
  "hub": {
-  "file": "hub.core.27c5d73d4075.tar.gz",
-  "sha256": "27c5d73d40752cc2edebcd3e116f3a21859867a65b7e0e049940998c1b7cdeff",
-  "size": 74305
+  "file": "hub.core.3e7dc5a733c9.tar.gz",
+  "sha256": "3e7dc5a733c94f434c708d53cc1ddaaf973405dc5831fd83e18e02dbb1250130",
+  "size": 74401
  },
  "announcer": {
-  "file": "announcer.voice.e82021ab4f45.tar.gz",
-  "sha256": "e82021ab4f45394836fc49eadb6621ef877429e475ed2845ec90242b78e17d67",
-  "size": 13255887
+  "file": "announcer.voice.5b3f67a48fda.tar.gz",
+  "sha256": "5b3f67a48fda917e88fdbf92b285b9662130def5564b5b9f6162ade3cf94c0fc",
+  "size": 16245761
  },
- "version": "20261219.110653",
- "published": "2026-12-19 11:06 UTC"
+ "version": "20261220.232246",
+ "published": "2026-12-20 23:22 UTC"
 }
