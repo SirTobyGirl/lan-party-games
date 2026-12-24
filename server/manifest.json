@@ -273,6 +273,27 @@
    "handheld_files": [
     "airwayisland.airwayisland.8bfa22bdb84b"
    ]
+  },
+  {
+   "id": "quipduel",
+   "title": "LAN Party Quip Duel",
+   "short": "Quip Duel",
+   "blurb": "Head-to-head comedy: write the funniest answer to a silly prompt and everyone votes. Two duel rounds, then a medal final.",
+   "binary": "quipduel",
+   "web": "web",
+   "handheld": "handheld",
+   "udp": 47875,
+   "web_port": 8220,
+   "logs": "game-logs",
+   "round_end": "host: results in",
+   "package": {
+    "file": "game.quipduel.4c6ff98436af.tar.gz",
+    "sha256": "4c6ff98436afadd66f4b9f53c02c2199f3e433a556211990b444d7c359e0df5a",
+    "size": 3109142
+   },
+   "handheld_files": [
+    "quipduel.quipduel.71166b8606e5"
+   ]
   }
  ],
  "hub": {
@@ -281,10 +302,10 @@
   "size": 74401
  },
  "announcer": {
-  "file": "announcer.voice.5b3f67a48fda.tar.gz",
-  "sha256": "5b3f67a48fda917e88fdbf92b285b9662130def5564b5b9f6162ade3cf94c0fc",
-  "size": 16245761
+  "file": "announcer.voice.a3d1324d3353.tar.gz",
+  "sha256": "a3d1324d3353108c7f01544501fe35eab89497edbad49d03ffe575f006ba65f2",
+  "size": 16309858
  },
- "version": "20261220.232246",
- "published": "2026-12-20 23:22 UTC"
+ "version": "20261224.162223",
+ "published": "2026-12-24 16:22 UTC"
 }
