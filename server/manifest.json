@@ -287,12 +287,12 @@
    "logs": "game-logs",
    "round_end": "host: results in",
    "package": {
-    "file": "game.quipduel.4c6ff98436af.tar.gz",
-    "sha256": "4c6ff98436afadd66f4b9f53c02c2199f3e433a556211990b444d7c359e0df5a",
-    "size": 3109142
+    "file": "game.quipduel.6ef59501502f.tar.gz",
+    "sha256": "6ef59501502fa6d2064df2946f433950a42467f2f93e1586f04b9d82a466376e",
+    "size": 3165969
    },
    "handheld_files": [
-    "quipduel.quipduel.71166b8606e5"
+    "quipduel.quipduel.eb2f14fba3fa"
    ]
   }
  ],
@@ -306,6 +306,6 @@
   "sha256": "a3d1324d3353108c7f01544501fe35eab89497edbad49d03ffe575f006ba65f2",
   "size": 16309858
  },
- "version": "20261224.162223",
- "published": "2026-12-24 16:22 UTC"
+ "version": "20261224.165518",
+ "published": "2026-12-24 16:55 UTC"
 }
